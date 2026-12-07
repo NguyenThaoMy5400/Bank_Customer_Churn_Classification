@@ -1,0 +1,28 @@
+﻿# Bank Customer Churn Predictor
+
+This project contains a Machine Learning application to predict bank customer churn. It uses:
+- **FastAPI** as the backend API serving the ML model.
+- **Streamlit** as the frontend web interface.
+- **Docker** and **Docker Compose** to containerize and run the entire application.
+
+## Prerequisites
+- Docker and Docker Compose installed on your system.
+
+## How to run locally
+
+1. Clone this repository (or navigate to this directory).
+2. Open a terminal and run:
+   `ash
+   docker-compose up --build
+   `
+3. Wait for the images to build and start.
+4. Access the web interface by opening your browser to:
+   [http://localhost:8501](http://localhost:8501)
+5. Access the FastAPI backend documentation (Swagger UI) at:
+   [http://localhost:8000/docs](http://localhost:8000/docs)
+
+## Project Structure
+- model/: Contains the script to train and export the model (	rain.py) and the exported model (churn_model.joblib).
+- ackend/: FastAPI application code and Dockerfile.
+- rontend/: Streamlit application code and Dockerfile.
+- docker-compose.yml: Docker composition file linking the frontend and backend.
