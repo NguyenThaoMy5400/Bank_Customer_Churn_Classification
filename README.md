@@ -5,6 +5,10 @@ This project contains a Machine Learning application to predict bank customer ch
 - **Streamlit** as the frontend web interface.
 - **Docker** and **Docker Compose** to containerize and run the entire application.
 
+## Live Demo
+You can try the deployed web application directly on Streamlit Community Cloud:
+- **Live App:** [https://bankcustomerchurnclassification.streamlit.app/](https://bankcustomerchurnclassification.streamlit.app/)
+
 ## Prerequisites
 - Docker and Docker Compose installed on your system.
 
@@ -22,6 +26,7 @@ This project contains a Machine Learning application to predict bank customer ch
    [http://localhost:8000/docs](http://localhost:8000/docs)
 
 ## Project Structure
+- `streamlit_app.py`: Standalone Streamlit entry point used for Streamlit Community Cloud deployment.
 - `model/`: Contains the script to train and export the model (`train.py`) and the exported model (`churn_model.joblib`).
 - `backend/`: FastAPI application code and `Dockerfile`.
 - `frontend/`: Streamlit application code and `Dockerfile`.
