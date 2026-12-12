@@ -7,7 +7,7 @@ This project contains a Machine Learning application to predict bank customer ch
 
 ## Live Demo
 You can try the deployed web application directly on Streamlit Community Cloud:
-- **Live App:** [https://bankcustomerchurnclassification.streamlit.app/](https://bankcustomerchurnclassification.streamlit.app/)
+- **Live App:** [![Streamlit App](https://streamlit.io)](https://bankcustomerchurnclassification.streamlit.app/)
 
 ## Prerequisites
 - Docker and Docker Compose installed on your system.
