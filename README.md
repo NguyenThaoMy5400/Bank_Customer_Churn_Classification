@@ -1,13 +1,16 @@
 # Bank Customer Churn Predictor
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://bankcustomerchurnclassification.streamlit.app/)
 
 This project contains a Machine Learning application to predict bank customer churn. It uses:
 - **FastAPI** as the backend API serving the ML model.
 - **Streamlit** as the frontend web interface.
 - **Docker** and **Docker Compose** to containerize and run the entire application.
 
-## Live Demo
+## Live Demo 
 You can try the deployed web application directly on Streamlit Community Cloud:
-- **Live App:** [![Streamlit App](https://streamlit.io)](https://bankcustomerchurnclassification.streamlit.app/)
+
+- **Live App:** [https://bankcustomerchurnclassification.streamlit.app/](https://bankcustomerchurnclassification.streamlit.app/)
+
 
 ## Prerequisites
 - Docker and Docker Compose installed on your system.
