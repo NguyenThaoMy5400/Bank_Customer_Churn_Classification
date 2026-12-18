@@ -6,26 +6,14 @@
 
 ## 1. Introduction
 
-The notebook [Bank_Customer_Churn_Classification.ipynb](Bank_Customer_Churn_Classification.ipynb) builds a binary classification pipeline to predict whether a bank customer will churn.
+**Bank Customer Churn Classification** is an end-to-end Machine Learning project built to predict customer churn on a 10,000-record banking dataset (20.37% churn rate). It covers exploratory data analysis (EDA) with `ydata-profiling`, a leak-free preprocessing and class-imbalance pipeline using `ColumnTransformer` (`StandardScaler`, `OneHotEncoder`) and `RandomOverSampler` inside `ImbPipeline`, and hyperparameter tuning across four classification models via 5-fold `StratifiedKFold` `GridSearchCV` optimizing for `Recall`. **Gradient Boosting** achieved the best test performance with **76.66% Recall**, **61.30% F1-score**, **86.58% ROC-AUC**, and **80.30% Accuracy**. Beyond the training notebook [Bank_Customer_Churn_Classification.ipynb](Bank_Customer_Churn_Classification.ipynb), the system is packaged into a containerized web application using **FastAPI**, **Streamlit**, and **Docker Compose**, and deployed live:
+
+- **Live Demo:** [https://bankcustomerchurnclassification.streamlit.app/](https://bankcustomerchurnclassification.streamlit.app/)
 
 Target variable:
 
 - `Exited = 0`: customer stays
 - `Exited = 1`: customer churns
-
-In addition to the research and training notebook, the project is packaged into a complete web application using **FastAPI** (backend), **Streamlit** (frontend), and **Docker Compose**, and is deployed online at:
-
-- **Live Demo:** [https://bankcustomerchurnclassification.streamlit.app/](https://bankcustomerchurnclassification.streamlit.app/)
-
-The current notebook focuses on:
-
-- manual EDA with visualizations;
-- automated EDA report generation using `ydata_profiling`;
-- preprocessing with `ColumnTransformer` and `Pipeline`;
-- class imbalance handling with `RandomOverSampler` inside `ImbPipeline`;
-- hyperparameter tuning with `GridSearchCV`;
-- comparing models across evaluation metrics on the test set;
-- selecting the best model prioritizing `Recall`, followed by `F1-score`.
 
 ## 2. Dataset
 
